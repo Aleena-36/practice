@@ -1,0 +1,10 @@
+ id	category_name
+ 1	Thriller
+ 2	Mystery
+ 3	Crime
+ 4	Romance
+ 5	Historical Fiction
+ 6	Adventure
+ 7	Horror
+ 8	Classics
+ 9	Science Fiction (Sci-Fi)
